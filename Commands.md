@@ -2,62 +2,85 @@ Command usage is printed to the console/chat whenever invalid arguments are prov
 **Simply typing** `/ah` will list all commands a user has permission to use.
 # Overview
 ## Arguments:
-* \<required\> - These parameters are required by the command and won't work without.
-* *[optional]* - As the name implies, these parameters are optional. If left out a default value will be used.
-## Time Commands
-#### `/afktime [player]`
-**Permission:** `liteplaytimerewards.afktime` | `liteplaytimerewards.afktime.other`  
+* \[required\] - These parameters are required by the command and won't work without.
+* *(optional)* - As the name implies, these parameters are optional. If left out a default value will be used.
+## General Commands
+#### `/revive [player]`
+**Permission:** `augmentedhardcore.revive`  
+**Alias:** `/rev`  
 **Arguments:**
-* `[player]` - The player you want to know the AFK time of.
+* `[player]` - The player you want to give a life to.
 
-Look up your current AFK time on the server, or that of another player.
+Give a life of your own to someone else.
 ***
-#### `/playtime [player]`
-**Permission:** `liteplaytimerewards.playtime` | `liteplaytimerewards.playtime.other`  
+#### `/mystats (player)`
+**Permission:** `augmentedhardcore.mystats` | `augmentedhardcore.mystats.other`  
+**Alias:** `/ms`  
 **Arguments:**
-* `[player]` - The player you want to know the playtime of.
+* *`(player)`* - The player you want to see the mystats GUI of.
 
-Look up your current playtime on the server, or that of another player.
-## Reward Commands
-#### `/givereward`
-**Permission:** `liteplaytimerewards.givereward` 
-
-Open up the give reward GUI for an easy way of giving rewards to players.  
-The GUI consists of all available rewards on your server. With easy to use controls you can select how you want the reward to be given to the player.  
-**Rewards given through this GUI will not reset the players time for that reward, nor will it look at permissions if one was setup.**
+Check your current AugmentedHardcore statistics.
 ***
-#### `/givereward <reward> <player> [amount] [broadcast]`
-**Permission:** `liteplaytimerewards.givereward`  
+#### `/nextlifepart (player)`
+**Permission:** `augmentedhardcore.nextlifepart` | `augmentedhardcore.nextlifepart.other`  
+**Alias:** `/nlp`  
 **Arguments:**
-* `<reward>` - The ID of the reward you want to give to the player.
-* `<player>` - The player you want to give the reward to.
-* `[amount]` - The amount of times you want to give this reward to the player.
-* `[broadcast]` - Wether or not the reward should broadcast to the whole server that it was claimed (if a broadcast message is setup).
+* *`(player)`* - The player you want to see the time till next life part of.
 
-Give a specific reward to a player.  
-**Rewards given through this command will not reset the players time for that reward, nor will it look at permissions if one was setup.**
+Check when you will receive your next life part.
 ***
-#### `/rewards`
-**Permission:** `liteplaytimerewards.rewards`  
-
-Open up the rewards GUI.  
-The rewards GUI will show the player all rewards they are eligible to claim. With info like name, description, amount redeemed, amount pending and time left till next claim this is a very useful GUI to give to players.
-## Admin Command
-#### `/lpr help`
-**Permission:** `liteplaytimerewards.help`  
-**Alias:** `/lpr`
-
-Show all available commands from the LPR plugin.
-***
-#### `/lpr reload`
-**Permission:** `liteplaytimerewards.reload`  
-
-Reload the config, messages and rewards files from the plugin and use them in game.
-***
-#### `/lpr reset <reward> <player>`
-**Permission:** `liteplaytimerewards.reset`  
+#### `/nextmaxhealth (player)`
+**Permission:** `augmentedhardcore.nextmaxhealth` | `augmentedhardcore.nextmaxhealth.other`  
+**Alias:** `/nmh`  
 **Arguments:**
-* `<reward>` - The ID of the reward you want to reset.
-* `<player>` - The player you want to reset the reward for.
+* *`(player)`* - The player you want to see the time till next max health of.
 
-Reset the reward time for that player to its configured state.
+Check when you will receive your next max health increase.
+***
+#### `/nextrevive (player)`
+**Permission:** `augmentedhardcore.nextrevive` | `augmentedhardcore.nextrevive.other`  
+**Alias:** `/nr`  
+**Arguments:**
+* *`(player)`* - The player you want to see the time till next revive of.
+
+Check how much cooldown is left on the revive command.
+***
+#### `/lifeparts (player)`
+**Permission:** `augmentedhardcore.lifeparts` | `augmentedhardcore.lifeparts.other`  
+**Alias:** `/lp`  
+**Arguments:**
+* *`(player)`* - The player you want to see the amount of life parts of.
+
+Check how many life parts you currently own.
+***
+#### `/lives (player)`
+**Permission:** `augmentedhardcore.lives` | `augmentedhardcore.lives.other`  
+**Arguments:**
+* *`(player)`* - The player you want to see the amount of lives of.
+
+Check how many lives you currently own.
+***
+#### `/deathbans (player)`
+**Permission:** `augmentedhardcore.deathbans` | `augmentedhardcore.deathbans.other`  
+**Arguments:**
+* *`(player)`* - The player you want to see the death bans GUI of.
+
+Check your current death bans.
+## Admin Commands
+#### `/lives (player)`
+**Permission:** `augmentedhardcore.lives` | `augmentedhardcore.lives.other`  
+**Arguments:**
+* *`(player)`* - The player you want to see the amount of lives of.
+
+Check how many lives you currently own.
+***
+
+***
+
+***
+
+***
+
+***
+
+***
