@@ -62,25 +62,70 @@ Check how many lives you currently own.
 ***
 #### `/deathbans (player)`
 **Permission:** `augmentedhardcore.deathbans` | `augmentedhardcore.deathbans.other`  
+**Alias:** `/db`  
 **Arguments:**
 * *`(player)`* - The player you want to see the death bans GUI of.
 
 Check your current death bans.
 ## Admin Commands
-#### `/lives (player)`
-**Permission:** `augmentedhardcore.lives` | `augmentedhardcore.lives.other`  
+#### `/augmentedhardcore help`  
+**Permission:** `augmentedhardcore.help`  
+**Alias:** `/ah help`  
+
+List of AugmentedHardcore commands.
+***
+#### `/augmentedhardcore reload`  
+**Permission:** `augmentedhardcore.reload`  
+**Alias:** `/ah reload`  
+
+Reload the AugmentedHardcore plugin.
+***
+#### `/augmentedhardcore addlives [player] [amount]`
+**Permission:** `augmentedhardcore.addlives` 
+**Alias:** `/ah addlives`  
 **Arguments:**
-* *`(player)`* - The player you want to see the amount of lives of.
+* *`[player]`* - The player you want to add lives to.
+* *`[amount]`* - The amount of lives you want to add to the player.
 
-Check how many lives you currently own.
+Add lives to a player.
 ***
+#### `/augmentedhardcore addlifeparts [player] [amount]`
+**Permission:** `augmentedhardcore.addlifeparts` 
+**Alias:** `/ah addlifeparts`  
+**Arguments:**
+* *`[player]`* - The player you want to add life parts to.
+* *`[amount]`* - The amount of life parts you want to add to the player.
 
+Add life parts to a player.
 ***
+#### `/augmentedhardcore setlives [player] [amount]`
+**Permission:** `augmentedhardcore.setlives` 
+**Alias:** `/ah setlives`  
+**Arguments:**
+* *`[player]`* - The player you want to set the lives of.
+* *`[amount]`* - The amount of lives you want the player to.
 
+Set the lives of a player.
 ***
+#### `/augmentedhardcore setlifeparts [player] [amount]`
+**Permission:** `augmentedhardcore.setlifeparts` 
+**Alias:** `/ah setlifeparts`  
+**Arguments:**
+* *`[player]`* - The player you want to set the life parts of.
+* *`[amount]`* - The amount of life parts you want the player to.
 
+Set the life parts of a player.
 ***
+#### `/undeathban [player]`  
+**Permission:** `augmentedhardcore.undeathban`  
+**Alias:** `/udb`  
+**Arguments:**
+* *`[player]`* - The player you want to unban from a death ban.
 
+Unban a player that was death banned.
 ***
+#### `/deathbanreset`  
+**Permission:** `augmentedhardcore.bypass.ban.spectator`  
+**Alias:** `/dbr`  
 
-***
+Reset your game mode when death banned to spectator.
