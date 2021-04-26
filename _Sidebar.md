@@ -7,4 +7,4 @@
   * [Overview](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#general-commands)
     * [General Commands](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#general-commands)
     * [Admin Commands](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#admin-commands)
-* [Permissions]()
+* [Permissions](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Permissions)
