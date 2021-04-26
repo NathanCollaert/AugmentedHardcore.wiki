@@ -8,3 +8,4 @@
     * [General Commands](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#general-commands)
     * [Admin Commands](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#admin-commands)
 * [Permissions](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Permissions)
+* [PlaceholderAPI](https://github.com/NathanCollaert/AugmentedHardcore/wiki/PlaceholderAPI)
