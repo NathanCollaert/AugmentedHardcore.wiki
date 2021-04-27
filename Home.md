@@ -24,7 +24,7 @@ Last but not least if you think the plugin is missing a feature or something is 
 ***
 # Initial Setup
 1. Download the AugmentedHardcore.x.x.x.jar file that corresponds to your platform. You can find the latest versions [here](https://www.spigotmc.org/resources/1-13-1-16-augmentedhardcore-enhance-your-hardcore-server-to-the-fullest.71483/history).
-2. Navigate to your mods/plugins directory. This is usually either /plugins/ or /mods/. Then place the AugmentedHardcore.jar in this directory.
+2. Navigate to your mods/plugins directory. This is usually either /plugins/ or /mods/. Then place the AugmentedHardcore jar in this directory.
 3. Fully stop & start your server, and allow the default config, messages and other files to be generated.
 4. Fully stop your server, and open the config file. It will be located at /plugins/AugmentedHardcore/config.yml.
 5. Read through the config file, and change the options to suit your server.
