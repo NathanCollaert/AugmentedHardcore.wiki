@@ -1,4 +1,4 @@
-![The AugmentedHardcore banner](https://i.imgur.com/ds1pJSs.jpg)  
+![The AugmentedHardcore banner](https://i.imgur.com/wrjBk9T.jpg)  
 Hello and welcome to the AugmentedHardcore Wiki page.  
 Here you'll find an extensive list of documentation and help in regards to the plugin.  
 The Wiki can teach you how to install, setup, configure and use AH effectively.
