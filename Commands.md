@@ -116,6 +116,14 @@ Set the lives of a player.
 
 Set the life parts of a player.
 ***
+#### `/augmentedhardcore reset [player]`  
+**Permission:** `augmentedhardcore.reset`  
+**Alias:** `/ah reset`  
+**Arguments:**
+* *`[player]`* - The player you want to reset it's from.
+
+Reset the statistics of a player to their initial state.
+***
 #### `/undeathban [player]`  
 **Permission:** `augmentedhardcore.undeathban`  
 **Alias:** `/udb`  
@@ -129,3 +137,9 @@ Unban a player that was death banned.
 **Alias:** `/dbr`  
 
 Reset your game mode when death banned to spectator.
+***
+#### `/serverdeathbans`  
+**Permission:** `augmentedhardcore.serverdeathbans`  
+**Alias:** `/sdb`  
+
+Check the current ongoing death bans on the server.
