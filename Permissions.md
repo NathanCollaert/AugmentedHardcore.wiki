@@ -12,6 +12,7 @@ AugmentedHardcore has its own permissions for each command and various other fea
 | augmentedhardcore.bypass.gainmaxhealth.kill | nobody | Ability to bypass gaining max health by killing other entities |
 | augmentedhardcore.bypass.gainmaxhealth.playtime | nobody | Ability to bypass gaining max health by playtime |
 | augmentedhardcore.bypass.artificialregeneration | nobody | Ability to bypass disabling of artificial health regeneration |
+| augmentedhardcore.bypass.revivecooldown | nobody | Ability to bypass the revive cooldown |
 | augmentedhardcore.gain.revive.death | everybody | Ability to revive someone who has been death banned |
 | augmentedhardcore.gain.revive.alive | everybody | Ability to revive someone who has more than 0 lives |
 | augmentedhardcore.revive | OP | [`/revive` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#revive-player) |
@@ -30,7 +31,9 @@ AugmentedHardcore has its own permissions for each command and various other fea
 | augmentedhardcore.lives.other | OP | [`/lives (player)` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#lives-player) |
 | augmentedhardcore.deathbans | OP | [`/deathbans` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#deathbans-player) |
 | augmentedhardcore.deathbans.other | OP | [`/deathbans (player)` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#deathbans-player) |
+| augmentedhardcore.serverdeathbans | OP | [`/serverdeathbans` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#serverdeathbans) |
 | augmentedhardcore.help | OP | [`/ah help` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-help) |
+| augmentedhardcore.reset | OP | [`/ah reset` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-reset-player) |
 | augmentedhardcore.reload | OP | [`/ah reload` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-reload) |
 | augmentedhardcore.setlives | OP | [`/ah setlives` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-setlives-player-amount) |
 | augmentedhardcore.addlives | OP | [`/ah addlives` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-addlives-player-amount) |
