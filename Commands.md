@@ -84,8 +84,8 @@ Reload the AugmentedHardcore plugin.
 **Permission:** `augmentedhardcore.addlives` 
 **Alias:** `/ah addlives`  
 **Arguments:**
-* *`[player]`* - The player you want to add lives to.
-* *`[amount]`* - The amount of lives you want to add to the player.
+* `[player]` - The player you want to add lives to.
+* `[amount]` - The amount of lives you want to add to the player.
 
 Add lives to a player.
 ***
@@ -93,8 +93,8 @@ Add lives to a player.
 **Permission:** `augmentedhardcore.addlifeparts` 
 **Alias:** `/ah addlifeparts`  
 **Arguments:**
-* *`[player]`* - The player you want to add life parts to.
-* *`[amount]`* - The amount of life parts you want to add to the player.
+* `[player]` - The player you want to add life parts to.
+* `[amount]` - The amount of life parts you want to add to the player.
 
 Add life parts to a player.
 ***
@@ -102,8 +102,8 @@ Add life parts to a player.
 **Permission:** `augmentedhardcore.setlives` 
 **Alias:** `/ah setlives`  
 **Arguments:**
-* *`[player]`* - The player you want to set the lives of.
-* *`[amount]`* - The amount of lives you want the player to.
+* `[player]` - The player you want to set the lives of.
+* `[amount]` - The amount of lives you want the player to.
 
 Set the lives of a player.
 ***
@@ -111,8 +111,8 @@ Set the lives of a player.
 **Permission:** `augmentedhardcore.setlifeparts` 
 **Alias:** `/ah setlifeparts`  
 **Arguments:**
-* *`[player]`* - The player you want to set the life parts of.
-* *`[amount]`* - The amount of life parts you want the player to.
+* `[player]` - The player you want to set the life parts of.
+* `[amount]` - The amount of life parts you want the player to.
 
 Set the life parts of a player.
 ***
@@ -120,7 +120,7 @@ Set the life parts of a player.
 **Permission:** `augmentedhardcore.reset`  
 **Alias:** `/ah reset`  
 **Arguments:**
-* *`[player]`* - The player you want to reset it's from.
+* `[player]` - The player you want to reset it's from.
 
 Reset the statistics of a player to their initial state.
 ***
@@ -128,13 +128,15 @@ Reset the statistics of a player to their initial state.
 **Permission:** `augmentedhardcore.undeathban`  
 **Alias:** `/udb`  
 **Arguments:**
-* *`[player]`* - The player you want to unban from a death ban.
+* `[player]` - The player you want to unban from a death ban.
 
 Unban a player that was death banned.
 ***
-#### `/deathbanreset`  
+#### `/deathbanreset (player)`  
 **Permission:** `augmentedhardcore.bypass.ban.spectator`  
-**Alias:** `/dbr`  
+**Alias:** `/dbr` 
+**Arguments:**
+* *`(player)`* - The player you want to spectator death ban reset. 
 
 Reset your game mode when death banned to spectator.
 ***
