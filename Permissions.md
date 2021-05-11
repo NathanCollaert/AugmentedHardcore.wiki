@@ -1,5 +1,5 @@
 AugmentedHardcore has its own permissions for each command and various other features of the plugin. The permissions are listed under each command in the [Commands](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands) section, however, it may be useful to see the permissions together in a list of their own. You will find the list below.
-# Permissions
+# List
 | Permission Node | Default | Description |
 | ------------- | ------------- | ------------- |
 | augmentedhardcore.bypass.ban | nobody | Ability to bypass death bans entirely |
