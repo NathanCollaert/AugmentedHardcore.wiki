@@ -1,4 +1,3 @@
-# PlaceholderAPI
 This is a list of all available placeholders.
 | Placeholder | Description |
 | ------------- | ------------- |
