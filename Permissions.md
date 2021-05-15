@@ -39,3 +39,5 @@ AugmentedHardcore has its own permissions for each command and various other fea
 | augmentedhardcore.addlives | OP | [`/ah addlives` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-addlives-player-amount) |
 | augmentedhardcore.addlifeparts | OP | [`/ah addlifeparts` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-addlifeparts-player-amount) |
 | augmentedhardcore.setlifeparts | OP | [`/ah setlifeparts` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-setlifeparts-player-amount) |
+| augmentedhardcore.addmaxhealth | OP | [`/ah addmaxhealth` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-addmaxhealth-player-amount) |
+| augmentedhardcore.setmaxhealth | OP | [`/ah setmaxhealth` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#augmentedhardcore-setmaxhealth-player-amount) |
