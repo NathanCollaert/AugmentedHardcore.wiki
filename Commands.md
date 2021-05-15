@@ -103,7 +103,7 @@ Add life parts to a player.
 **Alias:** `/ah setlives`  
 **Arguments:**
 * `[player]` - The player you want to set the lives of.
-* `[amount]` - The amount of lives you want the player to.
+* `[amount]` - The amount of lives you want the player to have.
 
 Set the lives of a player.
 ***
@@ -112,9 +112,27 @@ Set the lives of a player.
 **Alias:** `/ah setlifeparts`  
 **Arguments:**
 * `[player]` - The player you want to set the life parts of.
-* `[amount]` - The amount of life parts you want the player to.
+* `[amount]` - The amount of life parts you want the player to have.
 
 Set the life parts of a player.
+***
+#### `/augmentedhardcore addmaxhealth [player] [amount]`
+**Permission:** `augmentedhardcore.addmaxhealth` 
+**Alias:** `/ah addmaxhealth`  
+**Arguments:**
+* `[player]` - The player you want to add max health to.
+* `[amount]` - The amount of max health you want to add to the player.
+
+Add max health to a player.
+***
+#### `/augmentedhardcore setmaxhealth [player] [amount]`
+**Permission:** `augmentedhardcore.setmaxhealth` 
+**Alias:** `/ah setmaxhealth`  
+**Arguments:**
+* `[player]` - The player you want to set the max health of.
+* `[amount]` - The amount of max health you want the player to have.
+
+Set the max health of a player.
 ***
 #### `/augmentedhardcore reset [player]`  
 **Permission:** `augmentedhardcore.reset`  
@@ -131,14 +149,6 @@ Reset the statistics of a player to their initial state.
 * `[player]` - The player you want to unban from a death ban.
 
 Unban a player that was death banned.
-***
-#### `/deathbanreset (player)`  
-**Permission:** `augmentedhardcore.bypass.ban.spectator`  
-**Alias:** `/dbr` 
-**Arguments:**
-* *`(player)`* - The player you want to spectator death ban reset. 
-
-Reset your game mode when death banned to spectator.
 ***
 #### `/serverdeathbans`  
 **Permission:** `augmentedhardcore.serverdeathbans`  
