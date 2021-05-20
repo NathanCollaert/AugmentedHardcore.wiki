@@ -3,7 +3,7 @@ AugmentedHardcore has its own permissions for each command and various other fea
 | Permission Node | Default | Description |
 | ------------- | ------------- | ------------- |
 | augmentedhardcore.bypass.ban | nobody | Ability to bypass death bans entirely |
-| augmentedhardcore.bypass.ban.spectator | nobody | Ability to bypass death bans by being banned into spectator mode and the [`/deathbanreset` command](https://github.com/NathanCollaert/AugmentedHardcore/wiki/Commands#deathbanreset) |
+| augmentedhardcore.bypass.ban.spectator | nobody | Ability to bypass death bans by being banned into spectator mode |
 | augmentedhardcore.bypass.loselives | nobody | Ability to bypass losing lives |
 | augmentedhardcore.bypass.loselifeparts | nobody | Ability to bypass losing life parts |
 | augmentedhardcore.bypass.gainlifeparts.kill | nobody | Ability to bypass gaining life parts by killing other entities |
